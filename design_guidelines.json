@@ -1,0 +1,144 @@
+{
+  "design_system": {
+    "name": "Naya Sahaai - The Empathetic Guide",
+    "identity": {
+      "archetype": "Organic & Earthy + Soft Utility",
+      "core_values": ["Calm", "Clarity", "Empathy", "Trust"],
+      "visual_mood": "Institutional Softness - A government service that feels like a helping hand, not a bureaucracy."
+    },
+    "typography": {
+      "font_family": {
+        "heading": "Manrope, sans-serif",
+        "body": "Inter, sans-serif"
+      },
+      "scale": {
+        "h1": "text-4xl md:text-5xl font-bold tracking-tight text-teal-900",
+        "h2": "text-3xl md:text-4xl font-semibold tracking-tight text-teal-800",
+        "h3": "text-2xl font-semibold text-teal-800",
+        "body_large": "text-lg leading-relaxed text-stone-700",
+        "body_default": "text-base leading-relaxed text-stone-600",
+        "caption": "text-sm text-stone-500"
+      },
+      "imports": [
+        "@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap');"
+      ]
+    },
+    "colors": {
+      "palette": {
+        "primary": {
+          "DEFAULT": "#0F766E",
+          "foreground": "#FFFFFF",
+          "hover": "#115E59",
+          "light": "#CCFBF1"
+        },
+        "secondary": {
+          "DEFAULT": "#F5F5F4",
+          "foreground": "#1C1917"
+        },
+        "accent": {
+          "DEFAULT": "#F97316",
+          "foreground": "#FFFFFF",
+          "hover": "#EA580C"
+        },
+        "background": "#FAFAF9",
+        "surface": "#FFFFFF",
+        "muted": "#E7E5E4",
+        "border": "#E7E5E4",
+        "success": "#10B981",
+        "warning": "#F59E0B",
+        "error": "#EF4444"
+      },
+      "usage_rules": {
+        "background": "Use 'bg-stone-50' (#FAFAF9) as the global page background for warmth.",
+        "cards": "Use 'bg-white' with 'shadow-sm' or 'shadow-md' for content containers.",
+        "text": "Never use pure black. Use 'text-stone-900' for headings and 'text-stone-600' for body.",
+        "gradients": "Avoid harsh gradients. Use subtle 'bg-gradient-to-b from-teal-50 to-transparent' for hero sections."
+      }
+    },
+    "layout": {
+      "spacing": {
+        "container_padding": "p-6 md:p-12",
+        "section_gap": "gap-8 md:gap-16",
+        "internal_card_padding": "p-6 md:p-8"
+      },
+      "border_radius": {
+        "cards": "rounded-2xl md:rounded-3xl",
+        "buttons": "rounded-full",
+        "inputs": "rounded-xl"
+      },
+      "grids": {
+        "dashboard": "grid grid-cols-1 md:grid-cols-3 gap-6",
+        "wizard": "max-w-2xl mx-auto flex flex-col gap-8"
+      }
+    },
+    "components": {
+      "buttons": {
+        "primary": "bg-teal-700 hover:bg-teal-800 text-white rounded-full px-8 py-3 font-semibold shadow-lg shadow-teal-700/20 transition-all hover:-translate-y-0.5",
+        "secondary": "bg-white border-2 border-stone-200 text-stone-700 hover:border-teal-600 hover:text-teal-700 rounded-full px-8 py-3 font-medium transition-all",
+        "ghost": "text-stone-500 hover:text-teal-700 hover:bg-teal-50 rounded-full px-4 py-2 transition-colors"
+      },
+      "cards": {
+        "default": "bg-white rounded-3xl border border-stone-100 shadow-xl shadow-stone-200/50 p-8",
+        "interactive": "bg-white rounded-2xl border border-stone-200 hover:border-teal-500 hover:shadow-lg transition-all cursor-pointer p-6"
+      },
+      "inputs": {
+        "default": "h-12 rounded-xl border-stone-200 bg-stone-50 focus:bg-white focus:ring-2 focus:ring-teal-500/20 focus:border-teal-500 transition-all"
+      },
+      "wizard": {
+        "progress_bar": "h-2 bg-stone-200 rounded-full overflow-hidden",
+        "progress_fill": "h-full bg-teal-600 rounded-full transition-all duration-500 ease-out",
+        "step_title": "text-xl font-bold text-teal-900 mb-2",
+        "step_description": "text-stone-500 mb-6"
+      }
+    },
+    "assets": {
+      "images": [
+        {
+          "category": "hero_user",
+          "url": "https://images.unsplash.com/photo-1725477830947-fc3691eaaf72?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzd8MHwxfHNlYXJjaHwzfHxpbmRpYW4lMjBwZXJzb24lMjB1c2luZyUyMHBob25lJTIwaGFwcHl8ZW58MHx8fHwxNzY5ODc5NzQ3fDA&ixlib=rb-4.1.0&q=85",
+          "description": "Relatable Indian woman in sari using phone, looking calm/engaged. Use for Landing Page Hero."
+        },
+        {
+          "category": "success_action",
+          "url": "https://images.unsplash.com/photo-1635646917531-0806b8abcadd?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzd8MHwxfHNlYXJjaHwxfHxpbmRpYW4lMjBwZXJzb24lMjB1c2luZyUyMHBob25lJTIwaGFwcHl8ZW58MHx8fHwxNzY5ODc5NzQ3fDA&ixlib=rb-4.1.0&q=85",
+          "description": "Man in red outfit holding phone. Use for 'Report Submitted' or Success screens."
+        },
+        {
+          "category": "abstract_bg",
+          "url": "https://images.unsplash.com/photo-1761795116440-e5936123be44?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODd8MHwxfHNlYXJjaHwxfHxjYWxtaW5nJTIwYWJzdHJhY3QlMjBzaGFwZXMlMjBzb2Z0JTIwY29sb3JzfGVufDB8fHx8MTc2OTg3OTc1MXww&ixlib=rb-4.1.0&q=85",
+          "description": "Soft blue/white abstract layers. Use as subtle background texture for Auth or Dashboard."
+        }
+      ],
+      "icons": {
+        "library": "lucide-react",
+        "style": "Stroke width 1.5px, rounded caps. Use 'text-teal-600' for primary icons."
+      }
+    },
+    "motion": {
+      "transitions": "transition-all duration-300 ease-out",
+      "hover_lift": "hover:-translate-y-1 hover:shadow-lg",
+      "page_enter": "animate-in fade-in slide-in-from-bottom-4 duration-500"
+    },
+    "accessibility": {
+      "contrast": "Ensure all text is at least text-stone-600 on white backgrounds.",
+      "focus": "focus:ring-2 focus:ring-offset-2 focus:ring-teal-500",
+      "labels": "All inputs must have visible labels or aria-labels."
+    },
+    "instructions_to_main_agent": [
+      "1. THEME: Force LIGHT MODE. Do not implement dark mode toggle. The app must feel like 'paper' and 'daylight'.",
+      "2. WIZARD: The 5-step wizard is the core. Make it center-stage. Use a 'Card' layout that floats in the center of the screen.",
+      "3. TONE: Use 'You' and 'We'. 'We will help you', 'Tell us what happened'. Avoid legal jargon.",
+      "4. DASHBOARD: Use the 'Bento Grid' layout but keep it simple. 3 columns. Cards for 'Active Cases', 'Resolved', 'Pending Action'.",
+      "5. SHADCN: Customize the 'radius' in tailwind.config.js to '1rem' (16px) or '1.5rem' (24px) to match the rounded aesthetic.",
+      "6. FONTS: You MUST import Manrope and Inter in index.css.",
+      "7. DATA-TESTID: Add data-testid to every button, input, and card."
+    ],
+    "universal_guidelines": [
+      "Avoid generic centered layouts; use asymmetry where possible, but keep the Wizard focused.",
+      "Use 2-3x more spacing than typical designs.",
+      "Every interaction needs micro-animations.",
+      "Never use AI assistant Emoji characters.",
+      "Use 'sonner' for toasts."
+    ]
+  }
+}
